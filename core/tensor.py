@@ -115,6 +115,9 @@ class Tensor:
     def __pow__(self, exponent):
         if not np.isscalar(exponent):
             raise TypeError("only scalar constant exponents are supported")
+        if exponent == 0:
+            return self._result(np.ones_like(self.data), (self,),
+                                lambda g: self._accumulate(np.zeros_like(self.data)))
         return self._result(
             self.data**exponent, (self,),
             lambda g: self._accumulate(g * exponent * self.data**(exponent - 1)),
@@ -151,14 +154,16 @@ class Tensor:
         return self._coerce(other) @ self
 
     def sum(self, axis=None, keepdims=False):
-        if axis is None:
+        # NumPy permits scalar.sum(axis=0/-1); validate before normalizing.
+        data = self.data.sum(axis=axis, keepdims=keepdims)
+        if self.ndim == 0:
+            axes = ()
+        elif axis is None:
             axes = tuple(range(self.ndim))
         elif isinstance(axis, tuple):
             axes = tuple(a % self.ndim for a in axis)
         else:
             axes = (axis % self.ndim,)
-        # NumPy validates duplicate/out-of-range axes before graph construction.
-        data = self.data.sum(axis=axis, keepdims=keepdims)
 
         def derivative(g):
             if not keepdims:
@@ -169,7 +174,7 @@ class Tensor:
         return self._result(data, (self,), derivative)
 
     def mean(self, axis=None, keepdims=False):
-        if axis is None:
+        if axis is None or self.ndim == 0:
             count = self.data.size
         else:
             axes = axis if isinstance(axis, tuple) else (axis,)
@@ -181,7 +186,7 @@ class Tensor:
     def reshape(self, *shape):
         if len(shape) == 1 and isinstance(shape[0], (tuple, list)):
             shape = tuple(shape[0])
-        return self._result(self.data.reshape(*shape), (self,),
+        return self._result(self.data.reshape(shape), (self,),
                             lambda g: self._accumulate(g.reshape(self.shape)))
 
     def transpose(self, *axes):

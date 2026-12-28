@@ -67,7 +67,7 @@ def main():
                 lines.append(f'| {name} | {epoch} | {row["loss"]:.12f} | {row["accuracy"]:.2%} | {row["hidden_gradient_norm"]:.12g} |')
     lines.append("")
     for name in series:
-        lines.append(f"- {name}: 최초 통과 epoch={results[name]['first_pass_epoch']}; BCE <0.1 또는 정확도 ≥95% 판정={results[name]['passed']}.")
+        lines.append(f"- {name} 최초 도달 epoch={results[name]['first_pass_epoch']}, 100회 이내 BCE <0.1 또는 정확도 ≥95% 판정={results[name]['passed']}.")
     lines.extend([f"- Zero 0→50 절대 손실 변화={zero_delta}; ≤1e-10 판정={results['zero_plateau_pass']}.",
                   "- Zero에서는 모든 은닉 출력과 은닉 가중치 기울기가 0이다. 균형 라벨이 출력 편향 기울기도 상쇄하여 뉴런 대칭이 유지된다.",
                   "- Random과 He의 기울기 크기와 수렴 차이는 위 표와 전체 CSV의 관측치다. 깊은 네트워크의 기울기 폭주/소실까지 입증하는 실험은 아니다.",

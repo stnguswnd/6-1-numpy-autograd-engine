@@ -43,7 +43,8 @@ def run_xor(init="he", epochs=100, seed=42, width=16, lr=0.03):
             optimizer.step()
     first_pass = next((r["epoch"] for r in rows if r["loss"] < 0.1 or r["accuracy"] >= 0.95), None)
     return rows, {"init": init, "seed": seed, "epochs": epochs, "width": width,
-                  "lr": lr, "first_pass_epoch": first_pass, "passed": first_pass is not None,
+                  "lr": lr, "first_pass_epoch": first_pass,
+                  "passed": first_pass is not None and first_pass <= 100,
                   "final": rows[-1], "samples": 4, "source": "exact XOR truth table",
                   "timestamp_utc": datetime.now(timezone.utc).isoformat(),
                   "python": platform.python_version(), "numpy": np.__version__}

@@ -1,3 +1,6 @@
+test_mnist_uses_first_epoch_and_full_split (test_benchmarks.BenchmarkTests.test_mnist_uses_first_epoch_and_full_split) ... ok
+test_xor_late_convergence_does_not_pass (test_benchmarks.BenchmarkTests.test_xor_late_convergence_does_not_pass) ... ok
+test_xor_standard_he_and_zero (test_benchmarks.BenchmarkTests.test_xor_standard_he_and_zero) ... ok
 test_all_operations_layers_losses_and_mlp (test_engine.GradientChecks.test_all_operations_layers_losses_and_mlp) ... ok
 test_both_zero_error (test_engine.GradientChecks.test_both_zero_error) ... ok
 test_all_scales_and_bias_are_correct (test_engine.InitializationTests.test_all_scales_and_bias_are_correct) ... ok
@@ -43,6 +46,6 @@ test_missing_data_does_not_silently_download (test_mnist.IDXTests.test_missing_d
 test_official_split_count_is_enforced (test_mnist.IDXTests.test_official_split_count_is_enforced) ... ok
 
 ----------------------------------------------------------------------
-Ran 42 tests in 0.194s
+Ran 45 tests in 0.331s
 
 OK

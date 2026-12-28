@@ -1,0 +1,26 @@
+{
+  "init": "he",
+  "seed": 42,
+  "epochs": 100,
+  "width": 16,
+  "lr": 0.03,
+  "first_pass_epoch": 8,
+  "passed": true,
+  "final": {
+    "epoch": 100,
+    "loss": 0.008412384179132605,
+    "accuracy": 1.0,
+    "hidden_gradient_norm": 0.012476864381054753,
+    "hidden_unit_spread": 5.405086400993106,
+    "output_bias": -1.4032663368889784,
+    "p00": 0.007499015004776692,
+    "p01": 0.988569747264514,
+    "p10": 0.9932583903022171,
+    "p11": 0.007830922865771774
+  },
+  "samples": 4,
+  "source": "exact XOR truth table",
+  "timestamp_utc": "2026-12-28T04:31:46.927002+00:00",
+  "python": "3.13.5",
+  "numpy": "2.2.6"
+}

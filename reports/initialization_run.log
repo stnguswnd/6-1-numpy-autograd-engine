@@ -1,0 +1,15 @@
+{
+  "zero": {
+    "first_pass_epoch": null,
+    "final_loss": 0.6931471805599453
+  },
+  "random": {
+    "first_pass_epoch": 11,
+    "final_loss": 0.0775320149965924
+  },
+  "he": {
+    "first_pass_epoch": 8,
+    "final_loss": 0.008412384179132605
+  }
+}
+Zero plateau: True; delta=0.0

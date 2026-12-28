@@ -1,0 +1,48 @@
+test_all_operations_layers_losses_and_mlp (test_engine.GradientChecks.test_all_operations_layers_losses_and_mlp) ... ok
+test_both_zero_error (test_engine.GradientChecks.test_both_zero_error) ... ok
+test_all_scales_and_bias_are_correct (test_engine.InitializationTests.test_all_scales_and_bias_are_correct) ... ok
+test_zero_initializer_and_invalid_configuration (test_engine.InitializationTests.test_zero_initializer_and_invalid_configuration) ... ok
+test_bce_large_logits (test_engine.LayerLossTests.test_bce_large_logits) ... ok
+test_bce_mean (test_engine.LayerLossTests.test_bce_mean) ... ok
+test_ce_invalid_class (test_engine.LayerLossTests.test_ce_invalid_class) ... ok
+test_ce_uniform_logits (test_engine.LayerLossTests.test_ce_uniform_logits) ... ok
+test_cross_entropy_large_logits (test_engine.LayerLossTests.test_cross_entropy_large_logits) ... ok
+test_invalid_loss_targets (test_engine.LayerLossTests.test_invalid_loss_targets) ... ok
+test_linear_formula_and_parameters (test_engine.LayerLossTests.test_linear_formula_and_parameters) ... ok
+test_loss_targets_cannot_be_trainable (test_engine.LayerLossTests.test_loss_targets_cannot_be_trainable) ... ok
+test_relu_boundary (test_engine.LayerLossTests.test_relu_boundary) ... ok
+test_sequential_parameters_deduplicate_shared_layer (test_engine.LayerLossTests.test_sequential_parameters_deduplicate_shared_layer) ... ok
+test_sigmoid_extreme_logits (test_engine.LayerLossTests.test_sigmoid_extreme_logits) ... ok
+test_softmax_stable_shift_invariant_and_coupled (test_engine.LayerLossTests.test_softmax_stable_shift_invariant_and_coupled) ... ok
+test_softmax_sum_has_zero_gradient (test_engine.LayerLossTests.test_softmax_sum_has_zero_gradient) ... ok
+test_adam_first_two_updates_independent_reference (test_engine.OptimizerTests.test_adam_first_two_updates_independent_reference) ... ok
+test_sgd_known_update_without_graph (test_engine.OptimizerTests.test_sgd_known_update_without_graph) ... ok
+test_bias_gradient_sum_and_mean (test_engine.TensorTests.test_bias_gradient_sum_and_mean) ... ok
+test_constant_has_no_gradient (test_engine.TensorTests.test_constant_has_no_gradient) ... ok
+test_duplicate_edges (test_engine.TensorTests.test_duplicate_edges) ... ok
+test_isolated_missing_bias_sum_mutation_is_detected (test_engine.TensorTests.test_isolated_missing_bias_sum_mutation_is_detected)
+Deliberately wrong fixture, not an actual historical engine defect. ... ok
+test_no_grad_nested_and_exception_restores_mode (test_engine.TensorTests.test_no_grad_nested_and_exception_restores_mode) ... ok
+test_seed_shape_rejected (test_engine.TensorTests.test_seed_shape_rejected) ... ok
+test_shared_node_leaf_accumulates_intermediate_resets (test_engine.TensorTests.test_shared_node_leaf_accumulates_intermediate_resets) ... ok
+test_vector_external_gradient (test_engine.TensorTests.test_vector_external_gradient) ... ok
+test_vector_requires_seed (test_engine.TensorTests.test_vector_requires_seed) ... ok
+test_invalid_batch_size_and_length (test_mnist.BatchTests.test_invalid_batch_size_and_length) ... ok
+test_shuffle_keeps_pairs_and_reproducibility (test_mnist.BatchTests.test_shuffle_keeps_pairs_and_reproducibility) ... ok
+test_tail_batch_and_order (test_mnist.BatchTests.test_tail_batch_and_order) ... ok
+test_image_big_endian_shape_values (test_mnist.IDXTests.test_image_big_endian_shape_values) ... ok
+test_image_count_mismatch_and_extra_bytes (test_mnist.IDXTests.test_image_count_mismatch_and_extra_bytes) ... ok
+test_image_short_header (test_mnist.IDXTests.test_image_short_header) ... ok
+test_image_wrong_dimensions (test_mnist.IDXTests.test_image_wrong_dimensions) ... ok
+test_image_wrong_magic (test_mnist.IDXTests.test_image_wrong_magic) ... ok
+test_label_count_mismatch (test_mnist.IDXTests.test_label_count_mismatch) ... ok
+test_label_range (test_mnist.IDXTests.test_label_range) ... ok
+test_label_wrong_magic (test_mnist.IDXTests.test_label_wrong_magic) ... ok
+test_labels_big_endian (test_mnist.IDXTests.test_labels_big_endian) ... ok
+test_missing_data_does_not_silently_download (test_mnist.IDXTests.test_missing_data_does_not_silently_download) ... ok
+test_official_split_count_is_enforced (test_mnist.IDXTests.test_official_split_count_is_enforced) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.194s
+
+OK

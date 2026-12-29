@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+from os.path import relpath
 
 from train_xor import run_xor, save_csv
 
@@ -71,7 +72,7 @@ def main():
     lines.extend([f"- Zero 0→50 절대 손실 변화={zero_delta}; ≤1e-10 판정={results['zero_plateau_pass']}.",
                   "- Zero에서는 모든 은닉 출력과 은닉 가중치 기울기가 0이다. 균형 라벨이 출력 편향 기울기도 상쇄하여 뉴런 대칭이 유지된다.",
                   "- Random과 He의 기울기 크기와 수렴 차이는 위 표와 전체 CSV의 관측치다. 깊은 네트워크의 기울기 폭주/소실까지 입증하는 실험은 아니다.",
-                  "- 설정 변경 없이 지정한 조건으로 수행했다. 모든 epoch와 확률은 [loss.csv](loss.csv), 그림은 [init_loss.svg](../figures/init_loss.svg).", ""])
+                  f"- 설정 변경 없이 지정한 조건으로 수행했다. 모든 epoch와 확률은 [loss.csv](loss.csv), 그림은 [init_loss.svg]({relpath(args.figure, args.out_dir)}).", ""])
     (args.out_dir / "experiment.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps({name: {"first_pass_epoch": results[name]["first_pass_epoch"], "final_loss": series[name][-1]["loss"]} for name in series}, indent=2))
     print(f"Zero plateau: {results['zero_plateau_pass']}; delta={zero_delta}")

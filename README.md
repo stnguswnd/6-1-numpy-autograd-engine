@@ -1,5 +1,7 @@
 # AI의 속 엔진(두뇌)을 내 손으로 직접 만들어보기
 
+[평가항목별 상세 답변과 코드 연결](평가항목.md) · [검증 리포트](verification_report.md) · [실험 리포트](experiment_report.md)
+
 NumPy로 신경망의 예측부터 기울기 계산, 가중치 갱신까지 직접 구현했습니다. 학습이 멈춘 원인을 찾기 위해 미분 계산과 가중치 초기화를 따로 검증했습니다.
 
 **핵심 결과**　기울기 최대 상대 오차 6.20×10⁻¹¹ · XOR 8회 만에 전부 정답 · MNIST 정확도 94.55%
@@ -227,3 +229,7 @@ XOR은 네 점으로 학습과 확인을 모두 합니다. MNIST는 학습에 �
 - 텐서의 브로드캐스팅(Broadcasting)이 기울기 계산에 미치는 영향을 설명할 수 있다
 
 </details>
+
+## 2026-12-29 재실행
+
+Python 3.10.12 / NumPy 2.2.6에서 45개 테스트, 63개 기울기 검사, XOR 세 초기화 및 MNIST 전체 분할을 재실행했습니다. [실행 기록](reports/evaluation/execution.json)을 참고하세요. 시스템에 ensurepip가 없으면 `uv venv .venv --python python3`와 `uv pip install --python .venv/bin/python -r requirements.txt`로 격리 환경을 준비할 수 있습니다.

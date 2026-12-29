@@ -1,0 +1,47 @@
+[
+  {
+    "step": "tests",
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "seconds": 0.2289421558380127
+  },
+  {
+    "step": "gradient",
+    "command": ".venv/bin/python gradient_check.py --output reports/evaluation/verification.log",
+    "exit_code": 0,
+    "seconds": 0.07805395126342773
+  },
+  {
+    "step": "xor_he",
+    "command": ".venv/bin/python train_xor.py --init he --epochs 100 --seed 42 --out-dir reports/evaluation",
+    "exit_code": 0,
+    "seconds": 0.06409311294555664
+  },
+  {
+    "step": "xor_zero",
+    "command": ".venv/bin/python train_xor.py --init zero --epochs 100 --seed 42 --out-dir reports/evaluation",
+    "exit_code": 0,
+    "seconds": 0.06516051292419434
+  },
+  {
+    "step": "initialization",
+    "command": ".venv/bin/python compare_init.py --epochs 100 --seed 42 --out-dir reports/evaluation --figure reports/evaluation/init_loss.svg",
+    "exit_code": 0,
+    "seconds": 0.09675240516662598
+  },
+  {
+    "step": "mnist",
+    "command": ".venv/bin/python train_mnist.py --download --epochs 1 --seed 42 --out-dir reports/evaluation",
+    "exit_code": 0,
+    "seconds": 2.028991460800171
+  },
+  {
+    "step": "report_link_fix_validation",
+    "commands": [
+      ".venv/bin/python compare_init.py --epochs 100 --seed 42 --out-dir reports/evaluation --figure reports/evaluation/init_loss.svg",
+      ".venv/bin/python -m unittest discover -s tests -v"
+    ],
+    "exit_code": 0,
+    "note": "Regenerated after correcting report figure links for custom output directories."
+  }
+]

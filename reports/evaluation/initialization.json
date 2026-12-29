@@ -1,0 +1,82 @@
+{
+  "zero": {
+    "init": "zero",
+    "seed": 42,
+    "epochs": 100,
+    "width": 16,
+    "lr": 0.03,
+    "first_pass_epoch": null,
+    "passed": false,
+    "final": {
+      "epoch": 100,
+      "loss": 0.6931471805599453,
+      "accuracy": 0.5,
+      "hidden_gradient_norm": 0.0,
+      "hidden_unit_spread": 0.0,
+      "output_bias": 0.0,
+      "p00": 0.5,
+      "p01": 0.5,
+      "p10": 0.5,
+      "p11": 0.5
+    },
+    "samples": 4,
+    "source": "exact XOR truth table",
+    "timestamp_utc": "2026-12-29T05:54:18.241854+00:00",
+    "python": "3.10.12",
+    "numpy": "2.2.6"
+  },
+  "random": {
+    "init": "random",
+    "seed": 42,
+    "epochs": 100,
+    "width": 16,
+    "lr": 0.03,
+    "first_pass_epoch": 11,
+    "passed": true,
+    "final": {
+      "epoch": 100,
+      "loss": 0.07753201499659237,
+      "accuracy": 1.0,
+      "hidden_gradient_norm": 0.0768333838082077,
+      "hidden_unit_spread": 4.623553197639365,
+      "output_bias": -0.8718930176043418,
+      "p00": 0.1311628005704057,
+      "p01": 0.9286080602045954,
+      "p10": 0.948965062212523,
+      "p11": 0.04216210419466827
+    },
+    "samples": 4,
+    "source": "exact XOR truth table",
+    "timestamp_utc": "2026-12-29T05:54:18.255137+00:00",
+    "python": "3.10.12",
+    "numpy": "2.2.6"
+  },
+  "he": {
+    "init": "he",
+    "seed": 42,
+    "epochs": 100,
+    "width": 16,
+    "lr": 0.03,
+    "first_pass_epoch": 8,
+    "passed": true,
+    "final": {
+      "epoch": 100,
+      "loss": 0.008412384179132605,
+      "accuracy": 1.0,
+      "hidden_gradient_norm": 0.012476864381054753,
+      "hidden_unit_spread": 5.405086400993106,
+      "output_bias": -1.4032663368889782,
+      "p00": 0.007499015004776692,
+      "p01": 0.988569747264514,
+      "p10": 0.9932583903022171,
+      "p11": 0.007830922865771774
+    },
+    "samples": 4,
+    "source": "exact XOR truth table",
+    "timestamp_utc": "2026-12-29T05:54:18.267729+00:00",
+    "python": "3.10.12",
+    "numpy": "2.2.6"
+  },
+  "zero_delta_0_50": 0.0,
+  "zero_plateau_pass": true
+}

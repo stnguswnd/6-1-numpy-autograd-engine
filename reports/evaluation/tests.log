@@ -1,0 +1,51 @@
+test_mnist_uses_first_epoch_and_full_split (test_benchmarks.BenchmarkTests) ... ok
+test_xor_late_convergence_does_not_pass (test_benchmarks.BenchmarkTests) ... ok
+test_xor_standard_he_and_zero (test_benchmarks.BenchmarkTests) ... ok
+test_all_operations_layers_losses_and_mlp (test_engine.GradientChecks) ... ok
+test_both_zero_error (test_engine.GradientChecks) ... ok
+test_all_scales_and_bias_are_correct (test_engine.InitializationTests) ... ok
+test_zero_initializer_and_invalid_configuration (test_engine.InitializationTests) ... ok
+test_bce_large_logits (test_engine.LayerLossTests) ... ok
+test_bce_mean (test_engine.LayerLossTests) ... ok
+test_ce_invalid_class (test_engine.LayerLossTests) ... ok
+test_ce_uniform_logits (test_engine.LayerLossTests) ... ok
+test_cross_entropy_large_logits (test_engine.LayerLossTests) ... ok
+test_invalid_loss_targets (test_engine.LayerLossTests) ... ok
+test_linear_formula_and_parameters (test_engine.LayerLossTests) ... ok
+test_loss_targets_cannot_be_trainable (test_engine.LayerLossTests) ... ok
+test_relu_boundary (test_engine.LayerLossTests) ... ok
+test_sequential_parameters_deduplicate_shared_layer (test_engine.LayerLossTests) ... ok
+test_sigmoid_extreme_logits (test_engine.LayerLossTests) ... ok
+test_softmax_stable_shift_invariant_and_coupled (test_engine.LayerLossTests) ... ok
+test_softmax_sum_has_zero_gradient (test_engine.LayerLossTests) ... ok
+test_adam_first_two_updates_independent_reference (test_engine.OptimizerTests) ... ok
+test_sgd_known_update_without_graph (test_engine.OptimizerTests) ... ok
+test_bias_gradient_sum_and_mean (test_engine.TensorTests) ... ok
+test_constant_has_no_gradient (test_engine.TensorTests) ... ok
+test_duplicate_edges (test_engine.TensorTests) ... ok
+test_isolated_missing_bias_sum_mutation_is_detected (test_engine.TensorTests)
+Deliberately wrong fixture, not an actual historical engine defect. ... ok
+test_no_grad_nested_and_exception_restores_mode (test_engine.TensorTests) ... ok
+test_seed_shape_rejected (test_engine.TensorTests) ... ok
+test_shared_node_leaf_accumulates_intermediate_resets (test_engine.TensorTests) ... ok
+test_vector_external_gradient (test_engine.TensorTests) ... ok
+test_vector_requires_seed (test_engine.TensorTests) ... ok
+test_invalid_batch_size_and_length (test_mnist.BatchTests) ... ok
+test_shuffle_keeps_pairs_and_reproducibility (test_mnist.BatchTests) ... ok
+test_tail_batch_and_order (test_mnist.BatchTests) ... ok
+test_image_big_endian_shape_values (test_mnist.IDXTests) ... ok
+test_image_count_mismatch_and_extra_bytes (test_mnist.IDXTests) ... ok
+test_image_short_header (test_mnist.IDXTests) ... ok
+test_image_wrong_dimensions (test_mnist.IDXTests) ... ok
+test_image_wrong_magic (test_mnist.IDXTests) ... ok
+test_label_count_mismatch (test_mnist.IDXTests) ... ok
+test_label_range (test_mnist.IDXTests) ... ok
+test_label_wrong_magic (test_mnist.IDXTests) ... ok
+test_labels_big_endian (test_mnist.IDXTests) ... ok
+test_missing_data_does_not_silently_download (test_mnist.IDXTests) ... ok
+test_official_split_count_is_enforced (test_mnist.IDXTests) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.078s
+
+OK
